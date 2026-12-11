@@ -1,5 +1,7 @@
 # ENCCS Lesson Library - Project Guide
 
+> **Moved, 2026-12-11.** The ENCCS Lesson Library now lives at https://enccs.se/lessons/ and fills itself from GitHub: a public ENCCS repository with a Pages site and the topic `enccs-lesson` gets a card there (subject, level and maturity also come from topics). This site only forwards: the root and /lessons/ go to enccs.se/lessons/, and each old card page to its own lesson. The weekly "Find new lessons" workflow is switched off. The cards below stay as a record; Francesco's version is on the branch `francesco-original`.
+
 This is a static site built with [Zola](https://www.getzola.org/), a fast static site generator written in Rust. The site showcases ENCCS lesson materials with filtering, search, and external lesson links.
 
 ## Project Structure

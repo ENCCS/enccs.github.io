@@ -1,5 +1,7 @@
 +++
 title = "ENCCS - Lesson Library"
+# Since 2026-12-11 the library lives on enccs.se
+redirect_to = "https://enccs.se/lessons/"
 +++
 
 <script>
